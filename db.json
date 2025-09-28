@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "chuninh",
+      "age": 19,
+      "grade": "12a2"
+    },
+    {
+      "id": 2,
+      "name": "minh ngoc",
+      "age": 18,
+      "grade": "12a7"
+    },
+    {
+      "id": "1759066485913",
+      "name": "k",
+      "age": 7,
+      "grade": "c"
+    }
+  ]
+}
